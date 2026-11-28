@@ -1,0 +1,27 @@
+# Lista dos projetos sincronizados pelo Git.
+# Formato: caminho relativo a D:\Antigravity ; endereço no GitHub
+# Linha sem endereço = repositório só local (rode novo-repo.ps1 para publicar).
+# Linhas com # são ignoradas.
+
+Maria Anita\Landpage;https://github.com/rslima78/landpageMA.git
+Maria Anita\ProjetoMA;https://github.com/rslima78/ProjetoMA.git
+Maria Anita\ProjetoSECMA;https://github.com/rslima78/secretaria-escolar-secma.git
+Maria Anita\ProjetoSTUMA\StudentsMA;https://github.com/rslima78/StudentsMA.git
+Maria Anita\projetoPRINTMA\app;https://github.com/rslima78/PRINTMA.git
+Maria Anita\n8nbot;https://github.com/rslima78/maria-anitan8n.git
+Maria Anita\projetoCOMUNITYMA;https://github.com/rslima78/comunityMA.git
+Maria Anita\projetoLOGOMA;https://github.com/rslima78/projetoLOGOMA.git
+Maria Anita\projetoSOEMA;https://github.com/rslima78/soeMA.git
+Maria Anita\siteSemanaArte;https://github.com/rslima78/artecultura2026.git
+Pessoais\Htracker;https://github.com/rslima78/habtrackBOB.git
+Pessoais\MedMae;https://github.com/rslima78/MedMae.git
+Pessoais\Rummikub;https://github.com/rslima78/rummikub.git
+Pessoais\SANDRAcontas;https://github.com/rslima78/contasSandra.git
+Pessoais\receitasBOB;https://github.com/rslima78/minhas-receitas.git
+Pessoais\zeldacooking;https://github.com/rslima78/zeldacooking.git
+
+# Ainda sem GitHub (publique com: .\novo-repo.ps1 "Maria Anita\projetoBOLETIM")
+_git;
+Maria Anita\ProjetoPAINELLIVE;
+Maria Anita\CADASTRAPAIS\app;
+Maria Anita\projetoBOLETIM;

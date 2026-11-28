@@ -1,0 +1,45 @@
+# --- Dependências (cada máquina instala as suas) ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- Builds e caches ---
+dist/
+dist-electron/
+dev-dist/
+build/
+.next*/
+.vite/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# --- Segredos ---
+.env
+.env.*
+!.env.example
+
+# --- Bancos de dados locais ---
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# --- Configuração local de ferramentas ---
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# --- Lixo do sistema e do Drive ---
+Thumbs.db
+desktop.ini
+.DS_Store
+*.bak*
+*.tmp
+.tmp/
+*.log
