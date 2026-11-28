@@ -26,6 +26,13 @@ foreach ($r in Ler-Repos) {
         if ((Test-Path '.git\rebase-merge') -or (Test-Path '.git\rebase-apply') -or (Test-Path '.git\MERGE_HEAD')) {
             Anotar $nome 'conflito pendente de antes: abra o projeto e resolva' 'Red'; continue
         }
+        $gd = git rev-parse --git-dir 2>&1
+        if ($LASTEXITCODE -ne 0) {
+            if ("$gd" -match 'dubious ownership') {
+                Anotar $nome ('pasta com outro dono. Rode:  git config --global --add safe.directory "' + ($r.Caminho -replace '\\', '/') + '"') 'Red'
+            } else { Anotar $nome ('erro do Git: ' + (($gd | Select-Object -First 1) -as [string])) 'Red' }
+            continue
+        }
         $branch = git branch --show-current
         if (-not $branch) { Anotar $nome 'fora de uma branch (detached HEAD), pulei' 'Red'; continue }
         $temRemoto = [bool](git remote)

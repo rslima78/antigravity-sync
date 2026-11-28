@@ -1,4 +1,4 @@
-# Lista dos projetos sincronizados pelo Git.
+﻿# Lista dos projetos sincronizados pelo Git.
 # Formato: caminho relativo a D:\Antigravity ; endereço no GitHub
 # Linha sem endereço = repositório só local (rode novo-repo.ps1 para publicar).
 # Linhas com # são ignoradas.
@@ -21,7 +21,7 @@ Pessoais\receitasBOB;https://github.com/rslima78/minhas-receitas.git
 Pessoais\zeldacooking;https://github.com/rslima78/zeldacooking.git
 
 # Ainda sem GitHub (publique com: .\novo-repo.ps1 "Maria Anita\projetoBOLETIM")
-_git;
-Maria Anita\ProjetoPAINELLIVE;
-Maria Anita\CADASTRAPAIS\app;
-Maria Anita\projetoBOLETIM;
+_git;https://github.com/rslima78/antigravity-sync.git
+Maria Anita\ProjetoPAINELLIVE;https://github.com/rslima78/ProjetoPAINELLIVE.git
+Maria Anita\CADASTRAPAIS\app;https://github.com/rslima78/CADASTRAPAIS.git
+Maria Anita\projetoBOLETIM;https://github.com/rslima78/projetoBOLETIM.git

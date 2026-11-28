@@ -27,14 +27,17 @@ function Ler-Repos {
 }
 
 # Arquivos que nunca devem ir para o GitHub
-$PadraoPerigoso = '(^|/)\.env($|\.)|\.db$|\.sqlite3?$|\.db-(wal|shm|journal)$|(^|/)node_modules/|(^|/)\.venv/|(^|/)venv/'
+# (planilhas e JSON em data/ costumam ter dados de alunos: libere com git add -f se for só exemplo)
+$PadraoPerigoso = '(^|/)\.env($|\.)|\.db$|\.sqlite3?$|\.db-(wal|shm|journal)$|(^|/)node_modules/|(^|/)\.venv/|(^|/)venv/|\.xls[xm]?$|(^|/)data/.*\.json$|estudantes.*\.json$'
 
 function Checar-Preparados {
     # Confere o que foi preparado com "git add" antes do commit.
     $problemas = @()
+    # Só barra arquivos NOVOS: os que já estão no GitHub não mudam de situação.
+    $novos = @(git -c core.quotepath=false diff --cached --name-only --diff-filter=A)
     $arquivos = git -c core.quotepath=false diff --cached --name-only --diff-filter=AM
     foreach ($a in $arquivos) {
-        if (($a -match $PadraoPerigoso) -and ($a -notmatch '\.example$')) {
+        if (($novos -contains $a) -and ($a -match $PadraoPerigoso) -and ($a -notmatch '\.example$')) {
             $problemas += "$a (arquivo sensível ou de dependência)"
             continue
         }
